@@ -6,6 +6,25 @@
     <title>Document</title>
 </head>
 <body>
-    <h1>index</h1>
+    <h1><%= title %></h1>
+    <ul>
+        <% messages.forEach((message)=>{%>
+            <li>
+                <ul>
+                    <li>
+                        User: <%= message.user %>
+                    </li>
+                    <li>
+                        Text: <%= message.text %>
+                    </li>
+                    <li>
+                        At: <%= message.added %>
+                    </li>
+                </ul>
+
+            </li>
+        <%})%>
+    </ul>
+
 </body>
 </html>
