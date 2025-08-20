@@ -6,25 +6,23 @@
     <title>Message board</title>
 </head>
 <body>
-    <h1><%= title %></h1>
-    <ul>
-        <% messages.forEach((message)=>{%>
-            <li>
-                <ul>
-                    <li>
-                        User: <%= message.user %>
-                    </li>
-                    <li>
-                        Text: <%= message.text %>
-                    </li>
-                    <li>
-                        At: <%= message.added %>
-                    </li>
-                </ul>
+    <header>
+        <h1><%= title %></h1>
+    </header>
+    <main>
+        <ul>
+            <% messages.forEach((message, index)=>{%>
+                <li>
+                    Text: <%= message.text %>
+                    <a href="/details/<%= index %>">
+                        <button>Details</button>
+                    </a>
 
-            </li>
-        <%})%>
-    </ul>
+                </li>
+            <%})%>
+        </ul>
+        <a href="/new">writte a message</a>
+    </main>
 
 </body>
 </html>

@@ -1,18 +1,10 @@
+const { render } = require("ejs")
 const { Router } = require("express")
 const indexRouter = Router() 
 
 
 const messages = [
-    {
-        text: "Hi there!",
-        user: "Amando",
-        added: new Date()
-    },
-    {
-        text: "Hello World!",
-        user: "Charles",
-        added: new Date()
-    }
+
 ]
 
 indexRouter.get("/",(req, res)=>{
@@ -24,6 +16,12 @@ indexRouter.post("/new", (req, res)=>{
     const text = req.body.message
     messages.push({text: text, user: name, added: new Date()})
     res.redirect("/")
+})
+
+indexRouter.get("/details/:id", (req, res)=>{
+    const int = parseInt(req.params.id)
+    console.log(messages[int])
+    res.render("message-details", {title: "Details of your messages", message: messages[int]})
 })
 
 module.exports = indexRouter
