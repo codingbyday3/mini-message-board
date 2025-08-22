@@ -1,28 +1,18 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Message board</title>
-</head>
-<body>
-    <header>
-        <h1><%= title %></h1>
-    </header>
-    <main>
-        <ul>
-            <% messages.forEach((message, index)=>{%>
-                <li>
-                    Text: <%= message.text %>
-                    <a href="/details/<%= index %>">
-                        <button>Details</button>
-                    </a>
 
-                </li>
-            <%})%>
-        </ul>
-        <a href="/new">writte a message</a>
-    </main>
+<header>
+    <h1><%= title %></h1>
+</header>
+<main>
+    <ul>
+        <% messages.forEach((message, index)=>{%>
+            <li>
+                Text: <%= message.text %>
+                <a href="/details/<%= index %>">
+                    <button>Details</button>
+                </a>
 
-</body>
-</html>
+            </li>
+        <%})%>
+    </ul>
+    <a href="/new">writte a message</a>
+</main>

@@ -1,0 +1,58 @@
+:root{
+    /* colors */
+    --clr-white-darker: rgb(233, 233, 233);
+    --clr-black-700:#212529;
+    --clr-black-500:#495057;
+    
+    --clr-background:var(--clr-white-darker);
+    --clr-container:white;
+    --clr-text:var(var(--clr-black-500));
+
+    /* font-familys */
+    --ff-poppins:"Poppins", sans-serif;
+    --ff-IBM-plex-mono: "IBM Plex Mono", monospace;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+* {
+  margin: 0;
+}
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    interpolate-size: allow-keywords;
+  }
+}
+body {
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  background-color: var(--clr-white-darker);
+  color: var(--clr-text);
+  background-color: var(--clr-white-darker);
+  font-family: var(--ff-IBM-plex-mono);
+  padding: 2rem;
+}
+img, picture, video, canvas, svg {
+  display: block;
+  max-width: 100%;
+}
+input, button, textarea, select {
+  font: inherit;
+}
+p, h1, h2, h3, h4, h5, h6 {
+  overflow-wrap: break-word;
+}
+p {
+  text-wrap: pretty;
+}
+h1, h2, h3, h4, h5, h6 {
+  text-wrap: balance;
+  color: var(--clr-black-700);
+  font-family: var(--ff-poppins);
+}
+#root, #__next {
+  isolation: isolate;
+}
+
+

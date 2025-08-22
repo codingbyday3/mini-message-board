@@ -1,14 +1,9 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Details</title>
-</head>
-<body>
-    <p>From: <%= message.user%></p>
+
+<header>
+    <h1><%= title%></h1>
+</header>
+<main>
+    <p>From: <%= message.user%></p> 
     <p>Message: <%= message.text%></p>
     <p>Sended: <%= message.added%></p>
-
-</body>
-</html>
+</main>
