@@ -20,8 +20,13 @@ indexRouter.post("/new", (req, res)=>{
 
 indexRouter.get("/details/:id", (req, res)=>{
     const int = parseInt(req.params.id)
-    console.log(messages[int])
-    res.render("message-details", {title: "Details of your messages", message: messages[int]})
+    const msg = messages[int]
+
+    if(!msg){
+        return res.status(404).send("Message not found")
+    }
+
+    res.render("message-details", {title: "Details of your messages", message: msg})
 })
 
 module.exports = indexRouter

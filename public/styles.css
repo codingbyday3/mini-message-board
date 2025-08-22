@@ -27,9 +27,8 @@
 body {
   line-height: 1.5;
   -webkit-font-smoothing: antialiased;
-  background-color: var(--clr-white-darker);
+  background-color: var(--clr-background);
   color: var(--clr-text);
-  background-color: var(--clr-white-darker);
   font-family: var(--ff-IBM-plex-mono);
   padding: 2rem;
 }
