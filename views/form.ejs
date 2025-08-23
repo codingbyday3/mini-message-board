@@ -2,13 +2,17 @@
 <header>
     <h1><%= title%></h1>
 </header>
-<main>
+<main class="form">
     <form method="POST" action="/new">
-        <label for="username">Your name</label>
-        <input name="username" id="username" type="text">
-        <label for="message">Message</label>
-        <input name="message" id="message" type="text">
+        <div>
+            <label for="username">Your name</label>
+            <input name="username" id="username" type="text">
+        </div>
+        <div>
+            <label for="message">Message</label>
+            <input name="message" id="message" type="text">
+        </div>
         <button type="submit">Send</button>
     </form>
-    <a href="/">Go back home</a>
+    <a href="/" class="redirect-link">Go back home</a>
 </main>
