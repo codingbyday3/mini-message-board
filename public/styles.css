@@ -45,7 +45,7 @@ header{
 }
 
 main{
-  height: 100%;
+  flex: 1;
 }
 img, picture, video, canvas, svg {
   display: block;
@@ -189,3 +189,13 @@ button[type="submit"]:hover{
 .form a{
   margin-top: auto;
 }
+
+.details{
+  display: flex;
+  flex-direction: column;
+}
+
+.details a{
+  margin-top: auto;
+}
+
